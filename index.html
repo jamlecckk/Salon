@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUXE Salon | Nairobi - Braiding, Haircut, Nails</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">LUXE<span>SALON</span></div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#booking">Book</a>
+  </div>
+  <a class="nav-btn" href="https://wa.me/254700000000">Book Now</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-text">
+    <p class="tag">NAIROBI • KIAMBU • WESTLANDS</p>
+    <h1>Look Good.<br>Feel <span>Confident.</span></h1>
+    <p class="hero-sub">Braiding, haircuts, nails & dreadlocks — done by pros who actually care about your hair.</p>
+    <div class="hero-btns">
+      <a class="btn-green" href="https://wa.me/254700000000?text=Hi%20Luxe!%20I%20want%20to%20book">Book on WhatsApp</a>
+      <a class="btn-outline" href="#services">View Prices</a>
+    </div>
+    <div class="hero-stats">
+      <div><b>4.9★</b><span>320+ Reviews</span></div>
+      <div><b>5+ Yrs</b><span>Experience</span></div>
+      <div><b>Open</b><span>Mon - Sat</span></div>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800&q=80" alt="Salon">
+    <div class="float-card">🔥 Today: Braiding 20% OFF</div>
+  </div>
+</header>
+
+<section id="services" class="section">
+  <h2>Our Services & Prices</h2>
+  <p class="section-sub">No hidden charges. What you see is what you pay.</p>
+  <div class="grid">
+    <div class="card"><img src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?w=600&q=80"><h3>Knotless Braids</h3><p>Neat, painless, lasts 4+ weeks</p><div class="price"><b>Ksh 1,500</b><button onclick="book('Knotless Braids - Ksh 1500')">Book</button></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&q=80"><h3>Fade Haircut</h3><p>Clean fade + shape up + wash</p><div class="price"><b>Ksh 500</b><button onclick="book('Fade Haircut - Ksh 500')">Book</button></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80"><h3>Manicure & Pedicure</h3><p>Gel, acrylics, classic polish</p><div class="price"><b>Ksh 800</b><button onclick="book('Manicure & Pedicure - Ksh 800')">Book</button></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&q=80"><h3>Dreadlocks</h3><p>Installation, retouch & styling</p><div class="price"><b>Ksh 2,000</b><button onclick="book('Dreadlocks - Ksh 2000')">Book</button></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?w=600&q=80"><h3>Silk Press / Blowout</h3><p>Smooth, shiny, no damage</p><div class="price"><b>Ksh 1,200</b><button onclick="book('Silk Press - Ksh 1200')">Book</button></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80"><h3>Makeup Glam</h3><p>Soft glam, bridal, photoshoot</p><div class="price"><b>Ksh 2,500</b><button onclick="book('Makeup Glam - Ksh 2500')">Book</button></div></div>
+  </div>
+</section>
+
+<section id="gallery" class="section dark">
+  <h2>Recent Work</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&q=80">
+    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600&q=80">
+    <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=600&q=80">
+    <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=80">
+  </div>
+  <p class="reviews">⭐⭐⭐⭐⭐ "Best braids in Nairobi, I didn't feel any pain!" — <b>Wanjiku, Westlands</b></p>
+  <p class="reviews">⭐⭐⭐⭐⭐ "Booked on WhatsApp in 2 mins. Very professional." — <b>Brian, Kiambu</b></p>
+</section>
+
+<section id="booking" class="section">
+  <h2>Book Your Seat</h2>
+  <p class="section-sub">Pick a service, pick a day — we confirm on WhatsApp in 5 mins.</p>
+  <form id="bookingForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <select id="service">
+      <option>Knotless Braids - Ksh 1,500</option>
+      <option>Fade Haircut - Ksh 500</option>
+      <option>Manicure & Pedicure - Ksh 800</option>
+      <option>Dreadlocks - Ksh 2,000</option>
+      <option>Silk Press - Ksh 1,200</option>
+      <option>Makeup Glam - Ksh 2,500</option>
+    </select>
+    <input type="date" id="date" required>
+    <button type="submit" class="btn-green full">Confirm on WhatsApp →</button>
+  </form>
+</section>
+
+<footer>
+  <h3>LUXE SALON</h3>
+  <p>Kiambu Road, Nairobi | Open Mon-Sat 8am - 8pm | Sun 10am - 5pm</p>
+  <p>📞 0756 182 585 | 📍 Find us on Google Maps</p>
+  <p class="small">© 2026 Luxe Salon Demo - Built by Jamleck</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
