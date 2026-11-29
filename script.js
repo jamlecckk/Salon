@@ -1,5 +1,5 @@
 // Change this to the salon's real WhatsApp number
-const WHATSAPP_NUMBER = "+254 756 182 585";
+const WHATSAPP_NUMBER = "+254 797 968 959";
 
 function book(serviceName) {
   const message = `Hi LUXE Salon! I want to book: ${serviceName}. Is there a slot available?`;
